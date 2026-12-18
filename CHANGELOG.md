@@ -4,6 +4,10 @@ This project follows [Semantic Versioning](https://semver.org/) and keeps histor
 
 ## [Unreleased]
 
+### Fixed
+
+- App shell rows stay content-sized on short pages at mobile widths; the bar and sidebar no longer stretch to fill the viewport.
+
 ## [0.4.0] - 2026-11-25
 
 Migration guide: [`docs/migration-0.4.0.md`](./docs/migration-0.4.0.md)
