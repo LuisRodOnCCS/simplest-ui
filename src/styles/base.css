@@ -256,6 +256,7 @@ hr {
 
 @media (max-width: 767px) {
   .ui-app-shell {
+    align-content: start;
     grid-template-columns: 1fr;
     grid-template-rows: auto auto auto;
   }

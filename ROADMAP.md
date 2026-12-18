@@ -1,6 +1,16 @@
 # Roadmap
 
-`v0.4.0` is the current release (released 2026-11-25). Released work is summarized below.
+`v0.4.1` is the current release (released 2026-12-18). Released work is summarized below.
+
+## v0.4.1 — App shell mobile row sizing
+
+Released 2026-12-18 · [`v0.4.1`](https://github.com/LuisRodOnCCS/simplest-ui/releases/tag/v0.4.1)
+
+- [x] Keep app shell auto rows content-sized at mobile widths so short pages do
+      not stretch the bar and sidebar to fill the viewport.
+- [x] Cover bar-only and bar-plus-sidebar mobile layouts with browser regression
+      tests in Chromium, Firefox and WebKit.
+- [x] Release core 0.4.1 and generator 0.1.5 with core range `^0.4.1`.
 
 ## v0.4.0 — Modal overlay top layer
 
